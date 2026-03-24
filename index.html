@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoClean Refill</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f5f7fa;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2ecc71, #27ae60);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #1e8449;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952') no-repeat center/cover;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+    }
+
+    .btn {
+      background: #27ae60;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      transition: 0.3s;
+    }
+
+    footer {
+      background: #1e8449;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>EcoClean Refill</h1>
+  <p>Soluciones de limpieza sostenibles para todo tipo de negocios</p>
+</header>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#productos">Productos</a>
+  <a href="#refill">Refill</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+  <h1>Todo en limpieza en un solo lugar</h1>
+  <p>Oficinas, hospitales, restaurantes, hoteles y más</p>
+  <button class="btn" onclick="alert('Contáctanos por WhatsApp')">Contáctanos</button>
+</section>
+
+<section class="section" id="productos">
+  <h2>Nuestros Productos</h2>
+  <div class="cards">
+    <div class="card">Papel y suministros</div>
+    <div class="card">Escobas y trapeadores</div>
+    <div class="card">Basureros</div>
+    <div class="card">Productos químicos</div>
+    <div class="card">Café y suministros</div>
+  </div>
+</section>
+
+<section class="section" id="refill">
+  <h2>Sistema Refill</h2>
+  <p>Reduce costos y cuida el medio ambiente rellenando tus productos de limpieza líquidos.</p>
+</section>
+
+<section class="section" id="contacto">
+  <h2>Contáctanos</h2>
+  <p>Email: contacto@ecoclean.com</p>
+  <p>Tel: 0000-0000</p>
+</section>
+
+<footer>
+  <p>© 2026 EcoClean Refill - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
